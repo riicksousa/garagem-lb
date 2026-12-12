@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garagem LB Detailing</title>
+<meta name="claude:search" content="Site de uma estética automotiva especializada em motos, com tabela de serviços e preços, galeria de antes e depois e formulário de agendamento online que monta a mensagem para o WhatsApp. Visual escuro com vermelho, no estilo de site de oficina ou detailing. Também chamado de landing page de lava-rápido de motos ou página de agendamento.">
+<meta name="description" content="Garagem LB Detailing – estética duas rodas em São Paulo. Lavagem, polimento e vitrificação de motos. Agende seu horário online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0e0e10;--bg2:#17171a;--card:#1f1f23;--line:#2e2e34;--ink:#f3f3f4;--mute:#a9a9b0;--red:#e10600;--red2:#ff2a1f;--gray:#6b6b72}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Saira Condensed",Impact,sans-serif;line-height:1.05;margin:0 0 .4em}
+h2{font-size:clamp(32px,5vw,48px)}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;border:0;background:var(--red);color:#fff;font:700 18px "Saira Condensed",sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--red2)}.btn.ghost{background:transparent;border:2px solid var(--line)}.btn.ghost:hover{border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--red2);outline-offset:3px}
+section{padding:72px 0}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 32px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:#fff;color:#111;box-shadow:0 1px 0 #0002}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+header img{height:52px;width:auto}
+header nav{display:flex;gap:22px;align-items:center;font-weight:600}
+header nav a{text-decoration:none}header nav a:hover{color:var(--red)}
+header .btn{min-height:42px;padding:0 18px;font-size:17px}
+@media(max-width:760px){header nav a:not(.btn){display:none}}
+</style>
+<header>
+  <div class="wrap">
+    <a href="#inicio" aria-label="Garagem LB – início"><img src="img/logo.png" alt="Garagem LB"></a>
+    <nav>
+      <a href="#servicos">Serviços</a>
+      <a href="#trabalhos">Antes e depois</a>
+      <a href="#local">Localização</a>
+      <a class="btn" href="#agendar">Agendar</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{padding:0;background:linear-gradient(90deg,var(--bg) 0 55%,var(--red) 55% 100%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;min-height:min(640px,calc(100vh - 68px))}
+.hero h1{font-size:clamp(42px,7vw,76px);text-transform:uppercase}
+.hero h1 span{color:var(--red)}
+.hero p{color:var(--mute);font-size:19px;max-width:46ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero figure{margin:0;align-self:stretch;padding:32px 0}
+.hero figure img{width:100%;height:100%;max-height:600px;object-fit:cover;border-radius:18px;box-shadow:0 30px 60px #0008}
+.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:36px}
+.facts b{display:block;font:800 30px "Saira Condensed",sans-serif}
+.facts span{color:var(--mute);font-size:15px}
+@media(max-width:860px){.hero{background:var(--bg)}.hero .wrap{grid-template-columns:1fr;gap:0;padding-top:40px}.hero figure img{max-height:420px}}
+</style>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <h1>Estética <span>duas rodas</span> em São Paulo</h1>
+      <p>Lavagem, polimento e vitrificação feitos só para motos. Escolha o serviço, o dia e o horário aqui no site. Seu pedido chega pronto no nosso WhatsApp.</p>
+      <div class="cta">
+        <a class="btn" href="#agendar">Agendar meu horário</a>
+        <a class="btn ghost" href="#servicos">Ver serviços e preços</a>
+      </div>
+      <div class="facts">
+        <div><b>+36 mil</b><span>seguidores no Instagram</span></div>
+        <div><b>Até 2 anos</b><span>de proteção na pintura</span></div>
+        <div><b>Vila Formosa</b><span>Zona Leste de SP</span></div>
+      </div>
+    </div>
+    <figure><img src="img/oficina-2.jpg" alt="Honda CG 160 Fan vermelha no estúdio da Garagem LB depois da lavagem"></figure>
+  </div>
+</section>
+
+<style>
+.srv{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:18px}
+.srv article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+.srv h3{font-size:26px}
+.srv p{color:var(--mute);margin:0 0 16px;flex:1}
+.srv .prot{font-size:14px;color:var(--ink);opacity:.85;margin-bottom:14px}
+.srv .price{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.srv .price b{font:800 30px "Saira Condensed",sans-serif;color:var(--red2)}
+.srv .price button{min-height:44px;padding:0 16px;font-size:16px}
+.srv article.hl{border-color:var(--red)}
+.srv .tag{align-self:flex-start;background:var(--red);color:#fff;font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;margin-bottom:10px}
+.grp{font:700 22px "Saira Condensed",sans-serif;color:var(--mute);margin:36px 0 14px}
+</style>
+<section id="servicos">
+  <div class="wrap">
+    <h2>Serviços e preços</h2>
+    <p class="lead">Valores da tabela atual (catálogo 08/2026). Precisa de algo diferente, como o polimento de uma peça específica? Escolha <b>Serviço sob medida</b> no agendamento e descreva o que você quer.</p>
+    <div id="lista-servicos"></div>
+  </div>
+</section>
+
+<style>
+#trabalhos{background:var(--bg2)}
+.gal{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.gal figure{flex:0 0 min(78%,320px);margin:0;scroll-snap-align:start}
+.gal img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px}
+.gal figcaption{color:var(--mute);font-size:15px;margin-top:10px}
+.galnav{display:flex;gap:10px;margin-top:18px}
+.galnav button{width:48px;height:48px;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
+.galnav button:hover{border-color:var(--ink)}
+</style>
+<section id="trabalhos">
+  <div class="wrap">
+    <h2>Antes e depois</h2>
+    <p class="lead">Trabalhos reais feitos no estúdio. Em cada foto, a parte de cima (ou a esquerda) é o antes.</p>
+    <div class="gal" id="gal" tabindex="0" aria-label="Galeria de trabalhos">
+      <figure><img src="img/antes-depois-1.jpg" alt="Tanque vermelho antes e depois do polimento" loading="lazy"><figcaption>Polimento de tanque: brilho recuperado e marcas removidas</figcaption></figure>
+      <figure><img src="img/antes-depois-2.jpg" alt="Motor Honda antes e depois da limpeza" loading="lazy"><figcaption>Limpeza técnica do motor</figcaption></figure>
+      <figure><img src="img/antes-depois-3.jpg" alt="Protetor de escapamento antes e depois do polimento" loading="lazy"><figcaption>Polimento de protetor de escapamento</figcaption></figure>
+      <figure><img src="img/oficina-1.jpg" alt="Moto cinza no estúdio da Garagem LB" loading="lazy"><figcaption>Nosso estúdio na Vila Formosa</figcaption></figure>
+    </div>
+    <div class="galnav">
+      <button type="button" id="prev" aria-label="Foto anterior">&#8592;</button>
+      <button type="button" id="next" aria-label="Próxima foto">&#8594;</button>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-bottom:48px}
+.steps div{border-left:4px solid var(--red);padding:4px 0 4px 18px}
+.steps b{font:700 22px "Saira Condensed",sans-serif;display:block}
+.steps span{color:var(--mute)}
+form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,4vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px}
+.full{grid-column:1/-1}
+label{display:block;font-weight:600;margin-bottom:6px}
+label small{color:var(--mute);font-weight:400}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px Barlow,sans-serif}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--red);border-color:var(--red)}
+.chk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.chk label{display:flex;gap:10px;align-items:center;font-weight:500;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0;cursor:pointer;min-height:48px}
+.chk input{width:20px;min-height:20px;height:20px;accent-color:var(--red);flex:none}
+.chk label:has(input:checked){border-color:var(--red)}
+.chk em{margin-left:auto;font-style:normal;color:var(--mute);white-space:nowrap}
+.err{color:var(--red2);font-size:15px;min-height:1.2em;margin-top:4px}
+.total{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:18px}
+.total b{font:800 32px "Saira Condensed",sans-serif}
+.total small{display:block;color:var(--mute)}
+#ok{display:none;margin-top:20px;background:var(--bg2);border:2px solid var(--red);border-radius:18px;padding:clamp(20px,4vw,32px)}
+#ok pre{white-space:pre-wrap;background:var(--bg);border-radius:10px;padding:16px;font:15px/1.5 Barlow,sans-serif;color:var(--ink)}
+#ok .row{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:640px){form{grid-template-columns:1fr}}
+</style>
+<section id="agendar">
+  <div class="wrap">
+    <h2>Agende seu horário</h2>
+    <p class="lead">Preencha em menos de um minuto. A confirmação final do horário é feita pelo WhatsApp.</p>
+    <div class="steps">
+      <div><b>1. Escolha</b><span>Selecione um ou mais serviços e conte qual é a sua moto.</span></div>
+      <div><b>2. Marque</b><span>Escolha o dia e o horário de entrega da moto.</span></div>
+      <div><b>3. Envie</b><span>O pedido abre pronto no WhatsApp. É só tocar em enviar.</span></div>
+    </div>
+
+    <form id="form" novalidate>
+      <div><label for="nome">Seu nome</label><input id="nome" name="nome" autocomplete="name" required><div class="err" id="e-nome"></div></div>
+      <div><label for="tel">Seu WhatsApp</label><input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000" required><div class="err" id="e-tel"></div></div>
+      <div class="full"><label for="moto">Sua moto <small>(marca, modelo e ano)</small></label><input id="moto" name="moto" placeholder="Ex.: Honda CG 160 Fan 2022" required><div class="err" id="e-moto"></div></div>
+      <div class="full"><label>Serviços</label><div class="chk" id="chk"></div><div class="err" id="e-srv"></div></div>
+      <div class="full" id="box-custom" hidden><label for="custom">Descreva o serviço sob medida</label><textarea id="custom" name="custom" placeholder="Ex.: polimento só do tanque e das rodas, limpeza da corrente…"></textarea><div class="err" id="e-custom"></div></div>
+      <div><label for="data">Data</label><input id="data" name="data" type="date" required><div class="err" id="e-data"></div></div>
+      <div><label for="hora">Horário de entrega da moto</label><select id="hora" name="hora" required><option value="">Escolha a data primeiro</option></select><div class="err" id="e-hora"></div></div>
+      <div class="full"><label for="obs">Observações <small>(opcional)</small></label><textarea id="obs" name="obs" placeholder="Algum detalhe que devemos saber?"></textarea></div>
+      <div class="full total">
+        <div><small>Valor estimado</small><b id="total">R$ 0,00</b><small id="total-obs">Selecione um serviço</small></div>
+        <button class="btn" type="submit">Montar pedido no WhatsApp</button>
+      </div>
+    </form>
+
+    <div id="ok" role="status" aria-live="polite">
+      <h3 style="font-size:28px">Pedido pronto!</h3>
+      <p>Confira a mensagem abaixo e toque em <b>Enviar pelo WhatsApp</b>. Assim que recebermos, confirmamos o seu horário.</p>
+      <pre id="msg"></pre>
+      <div class="row">
+        <a class="btn" id="wa" href="#" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+        <button class="btn ghost" type="button" id="copiar">Copiar mensagem</button>
+        <button class="btn ghost" type="button" id="novo">Fazer outro pedido</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#local{background:var(--red);color:#fff}
+#local .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px;align-items:start}
+#local p{margin:0 0 6px;font-size:18px}
+#local .btn{background:#111;margin-top:18px}#local .btn:hover{background:#000}
+.hrs{list-style:none;margin:0;padding:0}
+.hrs li{display:flex;justify-content:space-between;border-bottom:1px solid #fff4;padding:8px 0}
+</style>
+<section id="local">
+  <div class="wrap">
+    <div>
+      <h2>Onde estamos</h2>
+      <p>R. Rego Barros, 208 – Jardim Vila Formosa</p>
+      <p>São Paulo – SP, 03460-000</p>
+      <p>WhatsApp: (11) 97375-6394</p>
+      <p>Instagram: @_garagem_lb</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=R.+Rego+Barros,+208+-+Jardim+Vila+Formosa,+S%C3%A3o+Paulo+-+SP,+03460-000" target="_blank" rel="noopener">Abrir no Google Maps</a>
+    </div>
+    <div>
+      <h3 style="font-size:28px">Horário de atendimento</h3>
+      <ul class="hrs" id="hrs"></ul>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{padding:36px 0;color:var(--mute);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px #0007}
+.fab svg{width:32px;height:32px;fill:#fff}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© <span id="ano"></span> Garagem LB Detailing · Estética duas rodas</span>
+    <a href="https://www.instagram.com/_garagem_lb/" target="_blank" rel="noopener">Instagram @_garagem_lb</a>
+  </div>
+</footer>
+<a class="fab" href="https://wa.me/5511973756394" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
+</a>
+
+<script>
+{
+/* ===== CONFIGURAÇÃO – edite aqui ===== */
+const WHATS = '5511973756394';
+// Horário por dia da semana (0 = domingo). null = fechado. [abre, fecha] em horas.
+const HORARIO = {0:null,1:[9,18],2:[9,18],3:[9,18],4:[9,18],5:[9,18],6:[9,18]};
+const DIAS = ['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+const SERVICOS = [
+  {id:'conv',grupo:'Lavagens',nome:'Lavagem Convencional',preco:80,desc:'Limpeza externa completa para manter sua moto bem cuidada no dia a dia.',prot:'Proteção de 3 meses na pintura, motor e plásticos'},
+  {id:'det',grupo:'Lavagens',nome:'Lavagem Detalhada',preco:180,desc:'Limpeza minuciosa com atenção a cada detalhe. Inclui limpeza profunda do motor, rodas e transmissão.',prot:'Proteção de 1 ano na pintura, motor e plásticos',hl:'Mais pedida'},
+  {id:'tec',grupo:'Lavagens',nome:'Lavagem Técnica',preco:350,desc:'Revitalização total da moto, com desmontagem do banco, carenagens e outras peças para limpar áreas ocultas.',prot:'Proteção de 1 ano na pintura, motor e plásticos'},
+  {id:'pol',grupo:'Pacotes',nome:'Pacote Polimento',preco:390,desc:'Lavagem Detalhada + polimento para revitalização da pintura.',prot:'Proteção de 1 ano'},
+  {id:'vit',grupo:'Pacotes',nome:'Pacote Vitrificação',preco:850,desc:'Lavagem Detalhada + polimento + vitrificação da pintura e dos plásticos.',prot:'Proteção de 2 anos',hl:'Proteção máxima'},
+  {id:'escD',grupo:'Outros serviços',nome:'Polimento de escapamento (com desmontagem)',preco:300,desc:'Escapamento desmontado para polimento completo.'},
+  {id:'esc',grupo:'Outros serviços',nome:'Polimento de escapamento (sem desmontagem)',preco:130,desc:'Polimento das partes visíveis do escapamento.'},
+  {id:'pint',grupo:'Outros serviços',nome:'Pintura de escapamento',preco:170,desc:'Pintura do escapamento para renovar o visual.'},
+  {id:'custom',grupo:'Outros serviços',nome:'Serviço sob medida',preco:null,desc:'Polimento de uma peça específica, detalhamento de um ponto da moto ou outro pedido. O valor é combinado pelo WhatsApp.'}
+];
+/* ===================================== */
+
+const $ = s => document.querySelector(s);
+const brl = v => v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const pad = n => String(n).padStart(2,'0');
+const isoLocal = d => d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+
+// Cards de serviços
+const grupos = [...new Set(SERVICOS.map(s=>s.grupo))];
+$('#lista-servicos').innerHTML = grupos.map(g=>`
+  <div class="grp">${g}</div>
+  <div class="srv">${SERVICOS.filter(s=>s.grupo===g).map(s=>`
+    <article class="${s.hl?'hl':''}">
+      ${s.hl?`<span class="tag">${s.hl}</span>`:''}
+      <h3>${s.nome}</h3>
+      <p>${s.desc}</p>
+      ${s.prot?`<div class="prot">${s.prot}</div>`:''}
+      <div class="price"><b>${s.preco?brl(s.preco):'A combinar'}</b>
+        <button class="btn ghost" type="button" data-pick="${s.id}">Agendar</button></div>
+    </article>`).join('')}
+  </div>`).join('') + `<div class="grp">Em breve</div><p class="lead" style="margin:0">PPF (película de proteção de pintura).</p>`;
+
+// Checkboxes do formulário
+$('#chk').innerHTML = SERVICOS.map(s=>`
+  <label><input type="checkbox" name="srv" value="${s.id}"> ${s.nome}<em>${s.preco?brl(s.preco):'a combinar'}</em></label>`).join('');
+
+// Horário de atendimento
+$('#hrs').innerHTML = [1,2,3,4,5,6,0].map(d=>`<li><span>${DIAS[d]}</span><span>${HORARIO[d]?pad(HORARIO[d][0])+':00 – '+pad(HORARIO[d][1])+':00':'Fechado'}</span></li>`).join('');
+$('#ano').textContent = new Date().getFullYear();
+
+// Data mínima: amanhã
+const amanha = new Date(); amanha.setDate(amanha.getDate()+1);
+$('#data').min = isoLocal(amanha);
+const maxD = new Date(); maxD.setDate(maxD.getDate()+60);
+$('#data').max = isoLocal(maxD);
+
+function diaSemana(v){ const [y,m,d] = v.split('-').map(Number); return new Date(y,m-1,d).getDay(); }
+
+function horarios(){
+  const v = $('#data').value, sel = $('#hora');
+  $('#e-data').textContent = '';
+  if(!v){ sel.innerHTML = '<option value="">Escolha a data primeiro</option>'; return; }
+  const h = HORARIO[diaSemana(v)];
+  if(!h){ sel.innerHTML = '<option value="">Fechado neste dia</option>'; $('#e-data').textContent = 'Não abrimos neste dia. Escolha outra data.'; return; }
+  const ops = [];
+  for(let i=h[0]; i<h[1]-1; i++) ops.push(`<option value="${pad(i)}:00">${pad(i)}:00</option>`);
+  sel.innerHTML = '<option value="">Escolha um horário</option>'+ops.join('');
+}
+$('#data').addEventListener('change', horarios);
+
+function escolhidos(){ return [...document.querySelectorAll('input[name=srv]:checked')].map(c=>SERVICOS.find(s=>s.id===c.value)); }
+
+function atualizar(){
+  const sel = escolhidos();
+  const soma = sel.reduce((t,s)=>t+(s.preco||0),0);
+  const temCustom = sel.some(s=>s.id==='custom');
+  $('#box-custom').hidden = !temCustom;
+  $('#total').textContent = brl(soma);
+  $('#total-obs').textContent = !sel.length ? 'Selecione um serviço' : temCustom ? 'Mais o valor do serviço sob medida, combinado no WhatsApp' : 'Valor de tabela; pode variar conforme o estado da moto';
+  $('#e-srv').textContent = '';
+}
+$('#chk').addEventListener('change', atualizar);
+
+// Botão "Agendar" nos cards
+document.addEventListener('click', e=>{
+  const b = e.target.closest('[data-pick]'); if(!b) return;
+  const c = document.querySelector(`input[name=srv][value="${b.dataset.pick}"]`);
+  c.checked = true; atualizar();
+  $('#agendar').scrollIntoView({behavior:'smooth'});
+});
+
+// Lembrar nome, telefone e moto neste navegador
+try{
+  const salvo = JSON.parse(localStorage.getItem('glb-cliente')||'{}');
+  ['nome','tel','moto'].forEach(k=>{ if(salvo[k]) $('#'+k).value = salvo[k]; });
+}catch(e){}
+
+// Máscara simples de telefone
+$('#tel').addEventListener('input', e=>{
+  let d = e.target.value.replace(/\D/g,'').slice(0,11);
+  if(d.length>6) e.target.value = `(${d.slice(0,2)}) ${d.slice(2,d.length-4)}-${d.slice(-4)}`;
+  else if(d.length>2) e.target.value = `(${d.slice(0,2)}) ${d.slice(2)}`;
+  else e.target.value = d;
+});
+
+function validar(){
+  let ok = true;
+  const erro = (id,txt)=>{ $('#e-'+id).textContent = txt; if(txt) ok = false; };
+  erro('nome', $('#nome').value.trim().length<2 ? 'Informe seu nome.' : '');
+  erro('tel', $('#tel').value.replace(/\D/g,'').length<10 ? 'Informe um WhatsApp com DDD.' : '');
+  erro('moto', $('#moto').value.trim().length<3 ? 'Informe o modelo da moto.' : '');
+  const sel = escolhidos();
+  erro('srv', !sel.length ? 'Escolha pelo menos um serviço.' : '');
+  erro('custom', sel.some(s=>s.id==='custom') && $('#custom').value.trim().length<5 ? 'Descreva o serviço que você precisa.' : '');
+  const d = $('#data').value;
+  erro('data', !d ? 'Escolha uma data.' : (d<$('#data').min || d>$('#data').max) ? 'Escolha uma data entre amanhã e os próximos 60 dias.' : !HORARIO[diaSemana(d)] ? 'Não abrimos neste dia. Escolha outra data.' : '');
+  erro('hora', !$('#hora').value ? 'Escolha um horário.' : '');
+  return ok;
+}
+
+$('#form').addEventListener('submit', e=>{
+  e.preventDefault();
+  if(!validar()){ const p = document.querySelector('.err:not(:empty)'); p && p.previousElementSibling && p.previousElementSibling.focus && p.previousElementSibling.focus(); return; }
+  const sel = escolhidos();
+  const soma = sel.reduce((t,s)=>t+(s.preco||0),0);
+  const [y,m,d] = $('#data').value.split('-');
+  const linhas = [
+    'Olá, Garagem LB! Quero agendar um horário pelo site.',
+    '',
+    `*Nome:* ${$('#nome').value.trim()}`,
+    `*WhatsApp:* ${$('#tel').value.trim()}`,
+    `*Moto:* ${$('#moto').value.trim()}`,
+    `*Data:* ${DIAS[diaSemana($('#data').value)]}, ${d}/${m}/${y}`,
+    `*Horário:* ${$('#hora').value}`,
+    '*Serviços:*',
+    ...sel.map(s=>`• ${s.nome} – ${s.preco?brl(s.preco):'a combinar'}`)
+  ];
+  if(sel.some(s=>s.id==='custom')) linhas.push(`*Serviço sob medida:* ${$('#custom').value.trim()}`);
+  linhas.push(`*Valor estimado:* ${brl(soma)}${sel.some(s=>s.id==='custom')?' + serviço sob medida':''}`);
+  if($('#obs').value.trim()) linhas.push(`*Observações:* ${$('#obs').value.trim()}`);
+  const texto = linhas.join('\n');
+  $('#msg').textContent = texto;
+  $('#wa').href = `https://wa.me/${WHATS}?text=${encodeURIComponent(texto)}`;
+  try{ localStorage.setItem('glb-cliente', JSON.stringify({nome:$('#nome').value,tel:$('#tel').value,moto:$('#moto').value})); }catch(err){}
+  $('#form').style.display = 'none';
+  $('#ok').style.display = 'block';
+  $('#ok').scrollIntoView({behavior:'smooth',block:'start'});
+});
+
+$('#copiar').addEventListener('click', async ()=>{
+  try{ await navigator.clipboard.writeText($('#msg').textContent); $('#copiar').textContent = 'Copiado!'; }
+  catch(e){ $('#copiar').textContent = 'Selecione e copie o texto acima'; }
+});
+$('#novo').addEventListener('click', ()=>{
+  $('#ok').style.display = 'none'; $('#form').style.display = '';
+  document.querySelectorAll('input[name=srv]').forEach(c=>c.checked=false);
+  ['custom','obs'].forEach(k=>$('#'+k).value='');
+  $('#data').value=''; horarios(); atualizar(); $('#copiar').textContent='Copiar mensagem';
+});
+
+// Galeria
+const gal = $('#gal');
+const passo = dir => gal.scrollBy({left: dir*gal.firstElementChild.offsetWidth+dir*18, behavior:'smooth'});
+$('#prev').addEventListener('click', ()=>passo(-1));
+$('#next').addEventListener('click', ()=>passo(1));
+gal.addEventListener('keydown', e=>{ if(e.key==='ArrowRight'){passo(1);e.preventDefault();} if(e.key==='ArrowLeft'){passo(-1);e.preventDefault();} });
+
+atualizar();
+}
+</script>
+</body>
+</html>
